@@ -23,4 +23,3 @@ Open http://localhost:5173
 - Real-time updates: server/server.js (socket.io) + client/src/pages.jsx (Detail)
 - Server-side winner: closeExpired() in server/server.js
 - Aggregation: GET /api/admin/stats
-
