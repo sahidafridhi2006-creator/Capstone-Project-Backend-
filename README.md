@@ -23,3 +23,5 @@ Open http://localhost:5173
 - Real-time updates: server/server.js (socket.io) + client/src/pages.jsx (Detail)
 - Server-side winner: closeExpired() in server/server.js
 - Aggregation: GET /api/admin/stats
+
+<img width="1917" height="1028" alt="Screenshot 2026-11-28 215145" src="https://github.com/user-attachments/assets/898c051e-c7de-4311-a84e-7f6b2801091b" />
